@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "SayBrave",
+    "slug": "saybrave",
+    "version": "0.1.0",
+    "scheme": "saybrave",
+    "platforms": ["ios", "android"],
+    "newArchEnabled": true
+  }
+}
